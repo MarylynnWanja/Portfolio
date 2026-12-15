@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marylynn W. | Executive and Operations Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EAF0EC; --card:#F7FAF8; --ink:#16302A; --muted:#4D655E; --line:#C9D7D0;
+  --accent:#F2B632; --accent-ink:#16302A; --b1:#CFE3D8; --b2:#F7DFA0; --b3:#BFD3E8; --b4:#F1C9BC;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#101D1A; --card:#172825; --ink:#E8F0EC; --muted:#9DB5AC; --line:#2C423C;
+    --b1:#25453B; --b2:#5A4A1B; --b3:#27405A; --b4:#5A3328; --accent-ink:#16302A; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#101D1A; --card:#172825; --ink:#E8F0EC; --muted:#9DB5AC; --line:#2C423C;
+  --b1:#25453B; --b2:#5A4A1B; --b3:#27405A; --b4:#5A3328; --accent-ink:#16302A; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0}
+h2{font-size:clamp(1.6rem,3.5vw,2.1rem);font-weight:700;margin-bottom:1.5rem}
+p{margin:0 0 1rem;max-width:62ch}
+
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;gap:1rem;flex-wrap:wrap}
+nav .mark{font-family:var(--display);font-weight:800;font-size:1.2rem;text-decoration:none}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;color:var(--muted);font-weight:500}
+nav ul a:hover{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:5px}
+
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;padding:3.5rem 0 4.5rem}
+.hero h1{font-size:clamp(2.5rem,6.2vw,4.4rem);font-weight:800;letter-spacing:-.025em}
+.hero .lede{font-size:1.2rem;color:var(--muted);margin:1.4rem 0 1.8rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.switch{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:0 0 1.6rem}
+.switch-label{font-weight:600;color:var(--muted)}
+.seg{display:inline-flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden;background:var(--card)}
+.seg button{font:inherit;font-weight:600;padding:.5rem 1.1rem;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button:focus-visible{outline-offset:-4px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.job li.hit::marker{content:"\2605  "}
+.job li.dim{opacity:.45}
+[data-view="operations"] .skill:nth-child(2){order:-1}
+[data-view="operations"] .tool-group:nth-child(4){order:-2}
+[data-view="operations"] .tool-group:nth-child(5){order:-1}
+[data-view="executive"] .tool-group:nth-child(3){order:-1}
+@media (prefers-reduced-motion:no-preference){.job li{transition:opacity .25s ease}}
+.intro{display:flex;align-items:center;gap:1.1rem;margin-bottom:1.4rem}
+.me{width:5.5rem;height:5.5rem;border-radius:50%;border:3px solid var(--ink);background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:1.6rem;overflow:hidden;box-shadow:4px 4px 0 var(--ink);flex:none}
+.me img{width:100%;height:100%;object-fit:cover;display:block}
+.hi{position:relative;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:.45rem .9rem;font-family:var(--display);font-weight:700}
+.hi::before{content:"";position:absolute;left:-9px;top:50%;width:14px;height:14px;background:var(--card);border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:translateY(-50%) rotate(45deg)}
+.btn{display:inline-block;padding:.8rem 1.35rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{filter:brightness(1.06)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+
+/* calendar motif */
+.week{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:1rem;box-shadow:8px 8px 0 var(--accent)}
+.week-head{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem;font-family:var(--display);font-weight:700;font-size:.85rem;color:var(--muted);margin-bottom:.6rem;text-align:center}
+.week-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem}
+.col{display:flex;flex-direction:column;gap:.4rem}
+.blk{border-radius:8px;padding:.45rem .5rem;font-size:.78rem;font-weight:600;line-height:1.2;color:var(--ink);overflow:hidden}
+.b1{background:var(--b1)}.b2{background:var(--b2)}.b3{background:var(--b3)}.b4{background:var(--b4)}
+.h1x{height:2.6rem}.h2x{height:4rem}.h3x{height:5.4rem}.gap{height:1.2rem}
+.week-note{margin:.9rem 0 0;font-size:.85rem;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){
+  .blk{animation:drop .5s ease both}
+  .col:nth-child(2) .blk{animation-delay:.08s}.col:nth-child(3) .blk{animation-delay:.16s}
+  .col:nth-child(4) .blk{animation-delay:.24s}.col:nth-child(5) .blk{animation-delay:.32s}
+  @keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+}
+
+section{padding:3.5rem 0;border-top:2px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
+.fact{background:var(--card);border-radius:14px;padding:1.1rem 1.2rem;border:1px solid var(--line)}
+.fact b{font-family:var(--display);font-size:1.15rem;display:block;margin-bottom:.2rem}
+.fact span{color:var(--muted);font-size:.95rem}
+
+.job{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem;padding:1.6rem 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.when{font-family:var(--display);font-weight:700;color:var(--muted);font-size:.95rem}
+.when small{display:block;font-family:var(--body);font-weight:400;margin-top:.2rem}
+.job h3{font-size:1.3rem;font-weight:700}
+.org{color:var(--muted);margin:.2rem 0 .8rem}
+.job ul{margin:0;padding-left:1.15rem;max-width:64ch}
+.job li{margin-bottom:.45rem}
+mark{background:linear-gradient(transparent 55%,var(--accent) 55%);color:inherit;padding:0 .1em}
+
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem}
+.skill h3{font-size:1.15rem;margin-bottom:.6rem}
+.skill p{font-size:.98rem;color:var(--muted);margin:0}
+.tool-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.tool-group{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem}
+.tool-group h3{font-size:1.1rem;margin-bottom:1rem}
+.tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(5.6rem,1fr));gap:1rem .6rem}
+.tool{display:flex;flex-direction:column;align-items:center;gap:.45rem;text-align:center;font-size:.85rem;font-weight:500;line-height:1.2}
+.ico{width:3.4rem;height:3.4rem;border-radius:14px;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:1.1rem;border:2px solid var(--ink);transition:transform .15s ease,box-shadow .15s ease}
+.tool:hover .ico{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--accent)}
+@media (max-width:780px){.tool-groups{grid-template-columns:1fr}}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.two ul{margin:0;padding-left:1.15rem}
+.two li{margin-bottom:.5rem}
+
+.contact{text-align:left}
+.contact h2{font-size:clamp(2rem,5vw,3.2rem)}
+.mail{font-family:var(--display);font-weight:700;font-size:clamp(1.15rem,3.4vw,1.8rem);text-decoration-color:var(--accent);text-decoration-thickness:4px;text-underline-offset:6px;word-break:break-word}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+.sticker-wrap{display:flex;justify-content:center;padding:1.5rem 0 2.5rem}
+.sticker{background:var(--accent);color:#16302A;border:6px solid #fff;border-radius:28px;padding:1.3rem 1.7rem;max-width:22rem;text-align:center;transform:rotate(-3deg);box-shadow:0 0 0 2px #16302A,6px 8px 0 rgba(0,0,0,.25);transition:transform .2s ease}
+.sticker:hover{transform:rotate(2deg) scale(1.04)}
+.sticker b{display:block;font-family:var(--display);font-size:1.8rem;line-height:1.05;margin-bottom:.45rem}
+.sticker p{margin:0 auto}
+.s-actions{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:1rem}
+.s-actions a{background:#16302A;color:#fff;border-radius:999px;padding:.5rem 1.1rem;font-weight:600;text-decoration:none}
+.s-actions a:focus-visible{outline-color:#fff}
+
+@media (max-width:780px){
+  .hero{grid-template-columns:1fr;gap:2rem;padding-top:2rem}
+  .job{grid-template-columns:1fr;gap:.4rem}
+  .skills,.facts,.two{grid-template-columns:1fr}
+  .week{box-shadow:5px 5px 0 var(--accent)}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="mark" href="#top">Marylynn W.</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="top">
+    <div>
+      <div class="intro">
+        <span class="me" role="img" aria-label="Portrait of Marylynn">MW</span>
+        <span class="hi">Hi, I’m Marylynn!</span>
+      </div>
+      <h1 id="headline">I keep leaders organized and operations running smoothly.</h1>
+      <p class="lede" id="lede">Executive and operations assistant, working remotely with teams across North America, Africa and Europe.</p>
+      <div class="switch" role="group" aria-labelledby="sw-l">
+        <span class="switch-label" id="sw-l">I’m hiring for:</span>
+        <div class="seg">
+          <button type="button" data-view="executive" aria-pressed="false">Executive</button>
+          <button type="button" data-view="operations" aria-pressed="false">Operations</button>
+          <button type="button" data-view="both" aria-pressed="true">Both</button>
+        </div>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="mailto:lynn@lynnthevirtualassistant.com">Email me</a>
+        <a class="btn ghost" href="http://www.linkedin.com/in/marylynn-w" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="week" aria-hidden="true">
+      <div class="week-head"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
+      <div class="week-grid">
+        <div class="col"><div class="blk b1 h2x">Board deck</div><div class="blk b3 h1x">Minutes</div><div class="blk b2 h2x">Customer calls</div></div>
+        <div class="col"><div class="blk b4 h3x">Travel itinerary</div><div class="blk b1 h1x">Follow-ups</div></div>
+        <div class="col"><div class="gap"></div><div class="blk b2 h2x">Dispatch jobs</div><div class="blk b3 h2x">Invoices</div></div>
+        <div class="col"><div class="blk b3 h1x">Agenda</div><div class="blk b1 h3x">Write the SOP</div><div class="blk b4 h1x">Onboarding</div></div>
+        <div class="col"><div class="blk b2 h2x">Calendar check</div><div class="blk b4 h2x">Investor pitch deck</div></div>
+      </div>
+      <p class="week-note">A typical week, color-coded.</p>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>I have spent more than three years in remote support roles, working with C-level leaders on one side and running day-to-day operations on the other. For leaders that means calendars, travel, and board and investor materials. For operations it means scheduling and dispatch, quotes and invoices, SOPs, and customer calls.</p>
+    <p>I like building processes from scratch, keeping complicated schedules on track, and handling confidential matters with discretion. I’m currently working through the Google Data Analytics Professional Certificate.</p>
+    <div class="facts">
+      <div class="fact"><b>3+ years</b><span>supporting executives and operations teams</span></div>
+      <div class="fact"><b>3 continents</b><span>North America, Africa and Europe</span></div>
+      <div class="fact"><b>80% fewer delays</b><span>after I introduced a follow-up process</span></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Where I’ve worked</h2>
+
+    <article class="job">
+      <div class="when">Feb 2026 – Nov 2026<small>Remote, USA</small></div>
+      <div>
+        <h3>Operations Assistant</h3>
+        <p class="org">Door &amp; Access Systems Service Company (contract)</p>
+        <ul>
+          <li>Scheduled and dispatched technicians across weekly service jobs, balancing workloads to keep completion on time.</li>
+          <li>Was the central point of contact between customers, technicians and management, handling inbound and outbound calls every day.</li>
+          <li>Prepared and issued quotes and invoices in QuickBooks, keeping billing accurate and payments moving.</li>
+          <li>Tracked job statuses and open follow-ups so no request was missed. The follow-up process I introduced <mark>reduced delays by 80%</mark>.</li>
+          <li>Updated SOPs, then trained and evaluated new hires to make onboarding clearer and more consistent.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">Aug 2025 – Dec 2025<small>Remote, Canada</small></div>
+      <div>
+        <h3>Executive Assistant &amp; Operations Support</h3>
+        <p class="org">33 Lock Inc.</p>
+        <ul>
+          <li>Planned executive travel end to end, from flights and accommodation to detailed itineraries.</li>
+          <li>Reconciled monthly company spending and processed reimbursements in Xero.</li>
+          <li>Prepared agendas, recorded and shared minutes, and tracked action items on internal task boards.</li>
+          <li>Organized SOPs and operational documentation so the whole team could find accurate information.</li>
+          <li>Shipped materials for conferences and events, keeping every asset on brand.</li>
+          <li>Refreshed investor pitch decks in Canva to match the company’s updated brand.</li>
+          <li>Ran cold outreach to prospective customers, generating meetings and responses.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">Nov 2023 – Apr 2025<small>Remote, Rwanda</small></div>
+      <div>
+        <h3>Executive Assistant</h3>
+        <p class="org">African Leadership University</p>
+        <ul>
+          <li>Managed calendars, virtual meetings and confidential communications for senior leaders.</li>
+          <li>Coordinated recruitment interviews, client-facing calls, and onboarding for candidates and clients.</li>
+          <li>Drafted agendas, took detailed minutes and tracked follow-ups across cross-functional teams.</li>
+          <li>Built structured communication and tracking systems that improved clarity and efficiency across departments.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">Jan 2023 – Jul 2023<small>Remote, USA</small></div>
+      <div>
+        <h3>Virtual Assistant, Financial &amp; Administrative Support</h3>
+        <p class="org">Freelance (maternity cover)</p>
+        <ul>
+          <li>Supported executive correspondence, virtual meetings and client communications while managing financial documentation and reporting.</li>
+          <li>Kept communication clear and professional across remote teams and clients.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">May 2022 – Dec 2022<small>Remote, Italy</small></div>
+      <div>
+        <h3>Administrative Support Assistant</h3>
+        <p class="org">Freelance</p>
+        <ul>
+          <li>Acted as the main point of contact for client communications, with prompt follow-up.</li>
+          <li>Coordinated local and international travel, including authorizations, databases and expense follow-ups.</li>
+          <li>Managed logistics and documentation for workshops and events.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>What I bring</h2>
+    <div class="skills">
+      <div class="skill"><h3>Executive support</h3><p>C-suite calendar management, meeting facilitation and minute-taking, board and investor presentation prep, complex travel coordination and confidential correspondence.</p></div>
+      <div class="skill"><h3>Operations</h3><p>SOP creation, workflow and process development, job scheduling and dispatch, quotes and invoicing, cross-functional coordination and stakeholder communication.</p></div>
+      <div class="skill"><h3>Customer contact</h3><p>Calm, clear communication by phone, email and chat, with prompt follow-up so nothing slips through.</p></div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <h2>Tools I work in</h2>
+    <div class="tool-groups">
+      <div class="tool-group"><h3>Planning and projects</h3><ul class="tools">
+        <li class="tool"><span class="ico b1">As</span>Asana</li>
+        <li class="tool"><span class="ico b3">Tr</span>Trello</li>
+        <li class="tool"><span class="ico b2">No</span>Notion</li>
+        <li class="tool"><span class="ico b4">Mo</span>Monday.com</li>
+      </ul></div>
+      <div class="tool-group"><h3>Communication</h3><ul class="tools">
+        <li class="tool"><span class="ico b2">Sl</span>Slack</li>
+        <li class="tool"><span class="ico b3">Zo</span>Zoom</li>
+        <li class="tool"><span class="ico b1">Te</span>Teams</li>
+        <li class="tool"><span class="ico b4">Di</span>Dialpad</li>
+      </ul></div>
+      <div class="tool-group"><h3>Office suites</h3><ul class="tools">
+        <li class="tool"><span class="ico b1">GW</span>Google Workspace</li>
+        <li class="tool"><span class="ico b3">MO</span>Microsoft Office</li>
+      </ul></div>
+      <div class="tool-group"><h3>CRM and field service</h3><ul class="tools">
+        <li class="tool"><span class="ico b4">Hu</span>HubSpot</li>
+        <li class="tool"><span class="ico b3">Sf</span>Salesforce</li>
+        <li class="tool"><span class="ico b2">GH</span>GoHighLevel</li>
+        <li class="tool"><span class="ico b1">Jo</span>Jobber</li>
+      </ul></div>
+      <div class="tool-group"><h3>Finance</h3><ul class="tools">
+        <li class="tool"><span class="ico b3">Xe</span>Xero</li>
+        <li class="tool"><span class="ico b1">QB</span>QuickBooks</li>
+      </ul></div>
+      <div class="tool-group"><h3>Design and AI</h3><ul class="tools">
+        <li class="tool"><span class="ico b3">Ca</span>Canva</li>
+        <li class="tool"><span class="ico b1">Ch</span>ChatGPT</li>
+        <li class="tool"><span class="ico b4">Cl</span>Claude</li>
+        <li class="tool"><span class="ico b2">Ge</span>Gemini</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section id="learning">
+    <div class="two">
+      <div>
+        <h2>Education</h2>
+        <p><strong>Bachelor of Education, Chemistry &amp; Biology</strong><br>Kenyatta University, Nairobi, Kenya<br>Second Class Honors, Upper Division</p>
+      </div>
+      <div>
+        <h2>Certifications</h2>
+        <ul>
+          <li>Workflow Specialist Certificate, Asana Academy</li>
+          <li>Fundamentals of Artificial Intelligence, IBM SkillsBuild</li>
+          <li>Virtual Assistant Certificate, ALX Africa</li>
+          <li>Google Data Analytics Professional Certificate (in progress)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Let’s get your week under control.</h2>
+    <p>I’m happy to talk about how I can support you or your team. References are available on request.</p>
+    <p><a class="mail" href="mailto:lynn@lynnthevirtualassistant.com">lynn@lynnthevirtualassistant.com</a></p>
+    <div class="cta" style="margin-top:1.2rem">
+      <a class="btn ghost" href="http://www.linkedin.com/in/marylynn-w" target="_blank" rel="noopener">Find me on LinkedIn</a>
+    </div>
+  </section>
+
+  <aside class="sticker-wrap">
+    <div class="sticker">
+      <b>Wait, don’t go! 👋</b>
+      <p>Please say hi before you leave. I’d love to connect.</p>
+      <div class="s-actions">
+        <a href="mailto:lynn@lynnthevirtualassistant.com">Email me</a>
+        <a href="http://www.linkedin.com/in/marylynn-w" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </aside>
+
+  <footer>© Marylynn W.</footer>
+</div>
+<script>
+(function(){
+  var heads={
+    both:"I keep leaders organized and operations running smoothly.",
+    executive:"I keep executives organized and every detail handled.",
+    operations:"I keep operations running and customers taken care of."
+  };
+  var ledes={
+    both:"Executive and operations assistant, working remotely with teams across North America, Africa and Europe.",
+    executive:"Executive assistant for C-level leaders, working remotely across North America, Africa and Europe.",
+    operations:"Operations assistant who keeps scheduling, billing, SOPs and customer follow-up on track."
+  };
+  /* One entry per job, one letter per bullet, in page order: e = executive work, o = operations work, blank = both. Update if bullets change. */
+  var tags=[['o','o','o','o','o'],['e','o','e','o','','e','o'],['e','e','e','o'],['e',''],['','e','o']];
+  var jobs=document.querySelectorAll('.job');
+  var btns=document.querySelectorAll('.seg button');
+  var h1=document.getElementById('headline');
+  var lede=document.getElementById('lede');
+  function apply(v){
+    var want=v==='executive'?'e':(v==='operations'?'o':'');
+    document.documentElement.setAttribute('data-view',v);
+    h1.textContent=heads[v];
+    lede.textContent=ledes[v];
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-view')===v?'true':'false');});
+    jobs.forEach(function(job,i){
+      job.querySelectorAll('li').forEach(function(li,k){
+        var t=(tags[i]||[])[k]||'';
+        li.classList.toggle('hit',!!want&&t===want);
+        li.classList.toggle('dim',!!want&&t!==''&&t!==want);
+      });
+    });
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      var v=b.getAttribute('data-view');
+      apply(v);
+      try{history.replaceState(null,'','#'+v);}catch(e){}
+    });
+  });
+  function fromHash(){
+    var h=(location.hash||'').slice(1);
+    if(h==='executive'||h==='operations'||h==='both'){apply(h);}
+  }
+  window.addEventListener('hashchange',fromHash);
+  fromHash();
+})();
+</script>
+</body>
+</html>
